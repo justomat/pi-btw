@@ -1,4 +1,4 @@
-# @justomat/pi-btw
+# @geraldi/pi-btw
 
 Claude Code `/btw` feature parity for [Pi](https://pi.dev) (`@earendil-works/pi-coding-agent`).
 
@@ -25,7 +25,7 @@ Ask quick side questions during an active session without polluting your main co
 From npm:
 
 ```bash
-pi install npm:@justomat/pi-btw
+pi install npm:@geraldi/pi-btw
 ```
 
 Or from GitHub:

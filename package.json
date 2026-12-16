@@ -1,5 +1,5 @@
 {
-  "name": "@justomat/pi-btw",
+  "name": "@geraldi/pi-btw",
   "version": "0.1.0",
   "description": "Claude Code /btw parity for Pi: single-turn, zero-tool side questions in a dismissible overlay without polluting session history",
   "type": "module",
