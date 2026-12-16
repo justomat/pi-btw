@@ -122,7 +122,7 @@ describe("btwExtension", () => {
 		const { ctx, notify } = makeFakeCtx();
 
 		await runBtw("", ctx);
-		expect(notify).toHaveBeenCalledWith("Usage: /btw <question>", "info");
+		expect(notify).toHaveBeenCalledWith("Usage: /btw [--split|--floating] <question>", "info");
 	});
 
 	it("streams a zero-tool single-turn side question and allows reopening with empty /btw", async () => {
@@ -172,7 +172,7 @@ describe("btwExtension", () => {
 		expect(notify).toHaveBeenCalledWith("Cleared /btw history.", "info");
 
 		await runBtw("", ctx);
-		expect(notify).toHaveBeenLastCalledWith("Usage: /btw <question>", "info");
+		expect(notify).toHaveBeenLastCalledWith("Usage: /btw [--split|--floating] <question>", "info");
 
 		// Add an exchange, then trigger session_start
 		const second = makeFakeCtx({ overlayResult: { kind: "dismiss" } });
@@ -180,7 +180,7 @@ describe("btwExtension", () => {
 		emit("session_start");
 
 		await runBtw("", second.ctx);
-		expect(second.notify).toHaveBeenLastCalledWith("Usage: /btw <question>", "info");
+		expect(second.notify).toHaveBeenLastCalledWith("Usage: /btw [--split|--floating] <question>", "info");
 	});
 
 	it("reports an error when no model is selected", async () => {

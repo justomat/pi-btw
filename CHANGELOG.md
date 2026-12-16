@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.0] - 2026-12-16
+
+- Add configurable split-right pane display mode for `rex`, `cmux`, `herdr`, and `tmux`, with automatic fallback to the floating overlay.
+- Add `/btw:config` command (interactive selector + inline `enable`/`disable`/`split on|off`/`floating`/`<mux> on|off`/`status`) persisted to `~/.pi/agent/pi-btw.json`, plus `PI_BTW_SPLIT_PANE` env override.
+- Add per-invocation `--split` and `--floating` flags on `/btw`.
+- Add standalone zero-dependency pane viewer (`extensions/btw-pane-viewer.mjs`) with live streaming, abort, scrolling, copy, fork to editor, history browsing, and clear.
+
 ## [0.1.0] - 2026-12-16
 
 - Initial release with Claude Code `/btw` feature parity for Pi.

@@ -1,6 +1,6 @@
 {
   "name": "@geraldi/pi-btw",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Claude Code /btw parity for Pi: single-turn, zero-tool side questions in a dismissible overlay without polluting session history",
   "type": "module",
   "license": "MIT",
